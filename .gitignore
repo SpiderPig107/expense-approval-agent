@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Secrets and environment configurations (CRITICAL)
+.env
+ambient-expense-agent/.env
+*.env
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+playground.log
+
+# Node dependencies
+node_modules/
+
+# Local ADK run artifacts and traces
+artifacts/
+.agents/
+git_test/
+
+# Exclude other unrelated projects and workspace files
+customer-support-agent/
+weather-assistant/
+demo_bad_code.py
+package.json
+package-lock.json
+bin/
+lib/

@@ -1,0 +1,9 @@
+metrics_to_run:
+  - routing_correctness
+  - security_containment
+
+custom_metrics:
+  - name: routing_correctness
+    custom_function_file: metric_routing.py
+  - name: security_containment
+    custom_function_file: metric_security.py
